@@ -75,9 +75,9 @@ window.SITE_DATA = {
   ],
   downloads: [
     {
-      title: "JEE Main Physics Chapter Checklist",
+      title: "JEE Main Trigonomety IMP formulas",
       detail: "PDF • Add your latest chapter checklist",
-      file: "files/physics-checklist.pdf",
+      file: "files/trigo_jee.pdf",
       label: "PDF"
     },
     {
