@@ -19,7 +19,7 @@ window.SITE_DATA = {
       category: "Study",
       description: "A focused chapter-wise preparation guide for the final stretch.",
       youtubeUrl: "https://youtube.com/shorts/lb94AASmDfI?si=RSHvaDZVrmz49p6R",
-      instagramUrl: "https://www.instagram.com/reel/YOUR_REEL_ID/",
+      instagramUrl: "https://www.instagram.com/reel/Dhp2mm7z0do/?utm_source=ig_web_copy_link&cnvx=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==",
       thumbnail: "images/jee-video.jpg",
       productIds: ["study-notebook", "phone-stand"]
     },
