@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Deekshith Verse — vlogs, study material and tech updates.">
+  <title>Deekshith Verse | Learn • Explore • Create</title>
+  <link rel="icon" href="images/logo.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="data.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Deekshith Verse home">
+      <img id="brandLogo" src="images/logo.png" alt="Deekshith Verse logo">
+      <span>DEEKSHiTH <b>VERSE</b></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav id="mainNav">
+      <a href="#videos">Videos</a><a href="#products">Products</a><a href="#downloads">Downloads</a><a href="#about">About</a>
+    </nav>
+    <a class="header-cta" id="headerYoutube" href="#" target="_blank" rel="noopener">Watch channel ↗</a>
+  </header>
+
+  <main id="home">
+    <section class="hero wrap">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="live-dot"></span> WELCOME TO MY DIGITAL SPACE</p>
+        <h1>Learn something.<br><em>Explore everything.</em></h1>
+        <p class="hero-description">Vlogs, useful study resources and tech updates — all in one place. Welcome to Deekshith Verse.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" id="heroYoutube" href="#" target="_blank" rel="noopener">Explore YouTube ↗</a>
+          <a class="button button-ghost" href="#downloads">Get study material ↓</a>
+        </div>
+        <div class="hero-note"><span>✦</span> Learn • Explore • Create</div>
+      </div>
+      <div class="hero-art" aria-label="Deekshith Verse channel artwork">
+        <div class="art-grid"></div>
+        <div class="art-card">
+          <div class="art-top"><span>DV / 01</span><span>CREATOR SPACE</span></div>
+          <div class="art-monogram">DV<span>.</span></div>
+          <div class="art-bottom"><strong>DEEKSHiTH VERSE</strong><small>CONTENT • COMMUNITY • CURIOSITY</small></div>
+        </div>
+        <span class="orbit orbit-a">✦</span><span class="orbit orbit-b">＋</span>
+        <span class="art-caption">YOUR NEXT CLICK<br>COULD TEACH YOU SOMETHING.</span>
+      </div>
+    </section>
+
+    <section class="section wrap" id="videos">
+      <div class="section-heading"><div><p class="eyebrow">WATCH & DISCOVER</p><h2>Latest videos<span>.</span></h2></div><p class="section-side">Fresh ideas, practical learning<br>and a little everyday life.</p></div>
+      <div class="video-grid" id="videoGrid"></div>
+    </section>
+
+    <section class="section wrap" id="products">
+      <div class="section-heading"><div><p class="eyebrow">TOOLS I USE & RECOMMEND</p><h2>Featured products<span>.</span></h2></div><p class="section-side">Useful picks, creator gear<br>and products from my store.</p></div>
+      <div class="filter-bar"><span>Browse all recommendations</span><button class="text-button" id="clearFilter">Show all products ↗</button></div>
+      <p class="filter-message" id="filterMessage" aria-live="polite"></p>
+      <div class="product-grid" id="productGrid"></div>
+    </section>
+
+    <section class="section downloads-section" id="downloads">
+      <div class="wrap">
+        <div class="section-heading"><div><p class="eyebrow">FREE RESOURCES</p><h2>Downloads<span>.</span></h2></div><p class="section-side">Notes, PDFs and useful<br>channel resources.</p></div>
+        <div class="download-list" id="downloadList"></div>
+      </div>
+    </section>
+
+    <section class="about-section wrap" id="about">
+      <div><p class="eyebrow">A LITTLE ABOUT THIS SPACE</p><h2>Curiosity has<br>no <em>limits.</em></h2></div>
+      <div class="about-copy"><p>Deekshith Verse brings together the things I enjoy creating and sharing: everyday vlogs, study material and technology updates. Explore the content, use the resources and stay curious.</p><a class="button button-primary" id="instagramCta" href="#" target="_blank" rel="noopener">Follow on Instagram ↗</a></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-main">
+      <a class="brand footer-brand" href="#home"><img id="footerLogo" src="images/logo.png" alt=""><span>DEEKSHiTH <b>VERSE</b></span></a>
+      <div class="footer-social" id="socialLinks"></div>
+      <p class="disclosure" id="affiliateDisclosure"></p>
+    </div>
+    <div class="wrap footer-bottom"><span>© <span id="year"></span> Deekshith Verse. All rights reserved.</span><a href="#home">Back to top ↑</a></div>
+  </footer>
+</body>
+</html>

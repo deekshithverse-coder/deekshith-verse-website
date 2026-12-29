@@ -1,0 +1,1 @@
+Place logo.png, product photos and video thumbnails in this folder. Replace sample paths in data.js.
