@@ -6,10 +6,10 @@
 window.SITE_DATA = {
   logo: "images/logo.png",
   youtube: "https://youtube.com/@deekshithverse?si=Dqj-DfehO-f78Ku1",
-  instagram: "https://www.instagram.com/YOUR_USERNAME/",
+  instagram: "https://www.instagram.com/deekshith.verse/",
   social: [
     { name: "YouTube", url: "https://youtube.com/@deekshithverse?si=Dqj-DfehO-f78Ku1" },
-    { name: "Instagram", url: "" },
+    { name: "Instagram", url: "https://www.instagram.com/deekshith.verse/" },
   ],
   affiliateDisclosure: "Disclosure: Some product links may be affiliate links. If you buy through them, I may earn a small commission at no extra cost to you. I may also list products that I sell directly.",
   videos: [
